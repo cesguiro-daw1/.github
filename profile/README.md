@@ -1,0 +1,10 @@
+# DAW 1.º: ejemplos y soluciones
+
+Código de los ejercicios de [cesguiro.es](https://cesguiro.es/doku.php?id=clase:daw:prog:start). Todo es
+público: no hace falta ser miembro de la organización.
+
+## Programación
+
+| Repositorio | Contenido | Temas |
+|---|---|---|
+| [prog-bookstore](https://github.com/cesguiro-daw1/prog-bookstore) | Aplicación de gestión de libros | [07](https://cesguiro.es/doku.php?id=clase:daw:prog:librerias) |
